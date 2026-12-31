@@ -119,6 +119,13 @@
   .card .plate svg{width:100%; height:100%; display:block}
   .card .body{padding:15px 16px 17px}
   .card h3{font-family:"Amiri",serif; font-weight:400; font-size:19px; margin:0; color:var(--ink); line-height:1.5}
+  .card .prices{list-style:none; margin:11px 0 0; padding:10px 0 0; border-top:1px solid rgba(177,138,80,.26)}
+  .card .prices li{display:flex; align-items:baseline; justify-content:space-between; gap:10px; font-size:13px; color:var(--muted); padding:2px 0}
+  .card .prices .price{color:var(--burgundy); font-weight:500; font-variant-numeric:tabular-nums}
+  .card .prices .price em{font-style:normal; font-size:10.5px; color:var(--gold); margin-inline-start:2px}
+  .badges{display:flex; flex-wrap:wrap; justify-content:center; gap:10px 22px; margin-top:26px}
+  .badges span{display:inline-flex; align-items:center; gap:7px; font-size:11.5px; color:var(--muted); letter-spacing:.02em}
+  .badges span::before{content:"◆"; color:var(--gold); font-size:9px}
   .card .en{
     margin:2px 0 0; font-family:"Cormorant Garamond",Georgia,serif;
     font-size:11.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--gold);
@@ -226,129 +233,97 @@
   <div class="wrap">
     <p class="kicker reveal">Our products</p>
     <h2 class="reveal">التشكيلة</h2>
-    <p class="lead reveal">ست عوالم من التمر، كل واحدة ليها مزاجها.</p>
+    <p class="lead reveal">جودة مضمونة وطعم لا يقاوم.</p>
+    <div class="badges reveal"><span>١٠٠٪ طبيعي</span><span>جودة عالية</span><span>توصيل لكل المناطق</span></div>
 
     <div class="grid">
       <article class="card reveal">
-        <div class="plate" aria-hidden="true">
-          <svg viewBox="0 0 320 200" role="presentation">
-            <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3E9DA"/><stop offset="1" stop-color="#E9DBC6"/></linearGradient></defs>
-            <rect width="320" height="200" fill="url(#g1)"/>
-            <path d="M160 34c34 0 58 26 58 62s-24 70-58 70-58-34-58-70 24-62 58-62Z" fill="#EFE3D2"/>
-            <g fill="#5A1F2C">
-              <ellipse cx="146" cy="112" rx="12" ry="17" transform="rotate(-18 146 112)"/>
-              <ellipse cx="170" cy="108" rx="12" ry="17" transform="rotate(12 170 108)"/>
-              <ellipse cx="156" cy="134" rx="12" ry="17" transform="rotate(4 156 134)"/>
-              <ellipse cx="180" cy="130" rx="12" ry="17" transform="rotate(22 180 130)"/>
-            </g>
-            <path d="M160 66c-4 12-4 20 0 30" stroke="#B18A50" stroke-width="1.2" fill="none"/>
-          </svg>
-        </div>
+        <div class="plate" aria-hidden="true"><svg viewBox="0 0 320 200" role="presentation"><rect width="320" height="200" fill="#F1E6D6"/><path d="M160 32c36 0 60 28 60 66s-26 72-60 72-60-34-60-72 24-66 60-66Z" fill="#EADCC8"/><g fill="#49111C"><ellipse cx="146" cy="110" rx="13" ry="18" transform="rotate(-18 146 110)"/><ellipse cx="170" cy="106" rx="13" ry="18" transform="rotate(12 170 106)"/><ellipse cx="156" cy="134" rx="13" ry="18" transform="rotate(4 156 134)"/><ellipse cx="180" cy="130" rx="13" ry="18" transform="rotate(22 180 130)"/></g><path d="M160 66c-4 12-4 20 0 30" stroke="#B18A50" stroke-width="1.2" fill="none"/></svg></div>
         <div class="body">
-          <h3>تمر سيوي فاخر</h3>
-          <p class="en">Premium Siwi Dates</p>
+          <h3>تمر الواحات السيوي السادة</h3>
+          <p class="en">Plain Siwi Oasis Dates</p>
+          <ul class="prices"><li><span>١ كيلو</span><span class="price">70 <em>ج.م</em></span></li><li><span>٢ كيلو</span><span class="price">135 <em>ج.م</em></span></li><li><span>٥ كيلو</span><span class="price">340 <em>ج.م</em></span></li></ul>
         </div>
       </article>
 
       <article class="card reveal">
-        <div class="plate" aria-hidden="true">
-          <svg viewBox="0 0 320 200" role="presentation">
-            <rect width="320" height="200" fill="#F1E6D6"/>
-            <path d="M160 30c36 0 60 28 60 66s-26 72-60 72-60-34-60-72 24-66 60-66Z" fill="#EADCC8"/>
-            <g fill="#49111C">
-              <ellipse cx="146" cy="110" rx="14" ry="19" transform="rotate(-14 146 110)"/>
-              <ellipse cx="174" cy="104" rx="14" ry="19" transform="rotate(10 174 104)"/>
-              <ellipse cx="154" cy="138" rx="14" ry="19" transform="rotate(2 154 138)"/>
-              <ellipse cx="184" cy="132" rx="14" ry="19" transform="rotate(20 184 132)"/>
-              <ellipse cx="166" cy="86" rx="13" ry="18" transform="rotate(-4 166 86)"/>
-            </g>
-          </svg>
-        </div>
+        <div class="plate" aria-hidden="true"><svg viewBox="0 0 320 200" role="presentation"><rect width="320" height="200" fill="#EFE6D7"/><path d="M160 32c36 0 60 28 60 66s-26 72-60 72-60-34-60-72 24-66 60-66Z" fill="#EADCC8"/><g fill="#49111C"><ellipse cx="146" cy="110" rx="13" ry="18" transform="rotate(-18 146 110)"/><ellipse cx="170" cy="106" rx="13" ry="18" transform="rotate(12 170 106)"/><ellipse cx="156" cy="134" rx="13" ry="18" transform="rotate(4 156 134)"/><ellipse cx="180" cy="130" rx="13" ry="18" transform="rotate(22 180 130)"/></g><path d="M160 66c-4 12-4 20 0 30" stroke="#B18A50" stroke-width="1.2" fill="none"/></svg></div>
         <div class="body">
-          <h3>تمر مجدول فاخر</h3>
-          <p class="en">Premium Medjool Dates</p>
+          <h3>تمر الوادي</h3>
+          <p class="en">Wadi Dates</p>
+          <ul class="prices"><li><span>١ كيلو</span><span class="price">80 <em>ج.م</em></span></li><li><span>٣ كيلو</span><span class="price">230 <em>ج.م</em></span></li><li><span>٥ كيلو</span><span class="price">390 <em>ج.م</em></span></li></ul>
         </div>
       </article>
 
       <article class="card reveal">
-        <div class="plate" aria-hidden="true">
-          <svg viewBox="0 0 320 200" role="presentation">
-            <rect width="320" height="200" fill="#EFE6D7"/>
-            <circle cx="160" cy="104" r="66" fill="#E8DAC5"/>
-            <g fill="#5A1F2C">
-              <ellipse cx="138" cy="100" rx="13" ry="18" transform="rotate(-16 138 100)"/>
-              <ellipse cx="166" cy="96" rx="13" ry="18" transform="rotate(8 166 96)"/>
-              <ellipse cx="152" cy="126" rx="13" ry="18" transform="rotate(2 152 126)"/>
-              <ellipse cx="178" cy="122" rx="13" ry="18" transform="rotate(18 178 122)"/>
-            </g>
-            <g fill="#B18A50">
-              <circle cx="128" cy="86" r="4"/><circle cx="150" cy="80" r="3.4"/><circle cx="176" cy="84" r="4"/><circle cx="192" cy="106" r="3.4"/><circle cx="140" cy="140" r="3.6"/>
-            </g>
-          </svg>
-        </div>
+        <div class="plate" aria-hidden="true"><svg viewBox="0 0 320 200" role="presentation"><rect width="320" height="200" fill="#F1E6D6"/><path d="M160 32c36 0 60 28 60 66s-26 72-60 72-60-34-60-72 24-66 60-66Z" fill="#EADCC8"/><g fill="#49111C"><ellipse cx="146" cy="110" rx="13" ry="18" transform="rotate(-18 146 110)"/><ellipse cx="170" cy="106" rx="13" ry="18" transform="rotate(12 170 106)"/><ellipse cx="156" cy="134" rx="13" ry="18" transform="rotate(4 156 134)"/><ellipse cx="180" cy="130" rx="13" ry="18" transform="rotate(22 180 130)"/></g><path d="M160 66c-4 12-4 20 0 30" stroke="#B18A50" stroke-width="1.2" fill="none"/></svg></div>
         <div class="body">
-          <h3>تمر محشي مكسرات</h3>
-          <p class="en">Dates Stuffed with Nuts</p>
+          <h3>تمر المجدول</h3>
+          <p class="en">Medjool Dates</p>
+          <ul class="prices"><li><span>١ كيلو</span><span class="price">350 <em>ج.م</em></span></li><li><span>٢ كيلو</span><span class="price">690 <em>ج.م</em></span></li></ul>
         </div>
       </article>
 
       <article class="card reveal">
-        <div class="plate" aria-hidden="true">
-          <svg viewBox="0 0 320 200" role="presentation">
-            <rect width="320" height="200" fill="#3F1220"/>
-            <circle cx="160" cy="102" r="64" fill="#4C1827"/>
-            <g fill="#7A3A2A">
-              <ellipse cx="140" cy="98" rx="13" ry="18" transform="rotate(-14 140 98)"/>
-              <ellipse cx="168" cy="94" rx="13" ry="18" transform="rotate(9 168 94)"/>
-              <ellipse cx="154" cy="124" rx="13" ry="18" transform="rotate(3 154 124)"/>
-              <ellipse cx="180" cy="120" rx="13" ry="18" transform="rotate(19 180 120)"/>
-            </g>
-            <g stroke="#C79A5E" stroke-width="1.1" fill="none" opacity=".9">
-              <path d="M126 84c8 6 12 12 14 20"/><path d="M186 108c-6 8-10 14-10 22"/>
-            </g>
-          </svg>
-        </div>
+        <div class="plate" aria-hidden="true"><svg viewBox="0 0 320 200" role="presentation"><rect width="320" height="200" fill="#3F1220"/><path d="M160 32c36 0 60 28 60 66s-26 72-60 72-60-34-60-72 24-66 60-66Z" fill="#4C1827"/><g fill="#7A3A2A"><ellipse cx="146" cy="104" rx="15" ry="20" transform="rotate(-14 146 104)"/><ellipse cx="174" cy="100" rx="15" ry="20" transform="rotate(9 174 100)"/><ellipse cx="158" cy="132" rx="15" ry="20" transform="rotate(3 158 132)"/></g><g stroke="#C79A5E" stroke-width="1.1" fill="none" opacity=".9"><path d="M132 90c8 6 12 12 14 20"/><path d="M182 112c-6 8-10 14-10 22"/></g></svg></div>
         <div class="body">
-          <h3>تمر مغلف بالشوكولاتة</h3>
-          <p class="en">Chocolate-Covered Dates</p>
+          <h3>مجدول محشي بالشوكولاتة والمكسرات</h3>
+          <p class="en">Medjool Stuffed with Chocolate & Nuts</p>
+          <ul class="prices"><li><span>١٦ بلحة</span><span class="price">270 <em>ج.م</em></span></li><li><span>٢٠ بلحة</span><span class="price">350 <em>ج.م</em></span></li></ul>
         </div>
       </article>
 
       <article class="card reveal">
-        <div class="plate" aria-hidden="true">
-          <svg viewBox="0 0 320 200" role="presentation">
-            <rect width="320" height="200" fill="#F2E8D9"/>
-            <path d="M112 74h96l-10 76h-76Z" fill="#E4D4BC"/>
-            <path d="M112 74h96l-4 14h-88Z" fill="#D9C6A9"/>
-            <path d="M138 74c0-12 8-20 22-20s22 8 22 20" stroke="#B18A50" stroke-width="2" fill="none"/>
-            <g fill="#49111C">
-              <circle cx="146" cy="106" r="7"/><circle cx="166" cy="102" r="7"/><circle cx="184" cy="108" r="7"/>
-              <circle cx="152" cy="126" r="7"/><circle cx="174" cy="124" r="7"/>
-            </g>
-          </svg>
-        </div>
+        <div class="plate" aria-hidden="true"><svg viewBox="0 0 320 200" role="presentation"><rect width="320" height="200" fill="#F2E8D9"/><path d="M160 32c36 0 60 28 60 66s-26 72-60 72-60-34-60-72 24-66 60-66Z" fill="#EADCC8"/><g fill="#49111C"><ellipse cx="140" cy="104" rx="14" ry="19" transform="rotate(-16 140 104)"/><ellipse cx="168" cy="100" rx="14" ry="19" transform="rotate(8 168 100)"/><ellipse cx="154" cy="130" rx="14" ry="19" transform="rotate(2 154 130)"/></g><g fill="#B18A50"><circle cx="128" cy="88" r="4"/><circle cx="152" cy="84" r="3.4"/><circle cx="178" cy="88" r="4"/><circle cx="140" cy="146" r="3.6"/></g></svg></div>
         <div class="body">
-          <h3>علب هدايا تمر مشكلة</h3>
-          <p class="en">Mixed Dates Gift Boxes</p>
+          <h3>مجدول محشي بالمكسرات</h3>
+          <p class="en">Medjool Stuffed with Nuts</p>
+          <ul class="prices"><li><span>نص كيلو</span><span class="price">300 <em>ج.م</em></span></li><li><span>١ كيلو</span><span class="price">590 <em>ج.م</em></span></li></ul>
         </div>
       </article>
 
       <article class="card reveal">
-        <div class="plate" aria-hidden="true">
-          <svg viewBox="0 0 320 200" role="presentation">
-            <rect width="320" height="200" fill="#EDE2D2"/>
-            <circle cx="160" cy="100" r="62" fill="none" stroke="#B18A50" stroke-width="1.2" opacity=".8"/>
-            <circle cx="160" cy="100" r="50" fill="#E6D7C0"/>
-            <g fill="#5A1F2C">
-              <ellipse cx="150" cy="92" rx="11" ry="16" transform="rotate(-20 150 92)"/>
-              <ellipse cx="172" cy="96" rx="11" ry="16" transform="rotate(14 172 96)"/>
-              <ellipse cx="160" cy="118" rx="11" ry="16" transform="rotate(2 160 118)"/>
-            </g>
-          </svg>
-        </div>
+        <div class="plate" aria-hidden="true"><svg viewBox="0 0 320 200" role="presentation"><rect width="320" height="200" fill="#EFE6D7"/><path d="M160 32c36 0 60 28 60 66s-26 72-60 72-60-34-60-72 24-66 60-66Z" fill="#EADCC8"/><g fill="#49111C"><ellipse cx="140" cy="104" rx="14" ry="19" transform="rotate(-16 140 104)"/><ellipse cx="168" cy="100" rx="14" ry="19" transform="rotate(8 168 100)"/><ellipse cx="154" cy="130" rx="14" ry="19" transform="rotate(2 154 130)"/></g><g fill="#B18A50"><circle cx="128" cy="88" r="4"/><circle cx="152" cy="84" r="3.4"/><circle cx="178" cy="88" r="4"/><circle cx="140" cy="146" r="3.6"/></g></svg></div>
         <div class="body">
-          <h3>تشكيلات تمر فاخرة</h3>
-          <p class="en">Luxury Date Collections</p>
+          <h3>تمر الوادي بالمكسرات</h3>
+          <p class="en">Wadi Dates with Nuts</p>
+          <ul class="prices"><li><span>نص كيلو</span><span class="price">150 <em>ج.م</em></span></li><li><span>١ كيلو</span><span class="price">300 <em>ج.م</em></span></li></ul>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="plate" aria-hidden="true"><svg viewBox="0 0 320 200" role="presentation"><rect width="320" height="200" fill="#F2E8D9"/><path d="M160 32c36 0 60 28 60 66s-26 72-60 72-60-34-60-72 24-66 60-66Z" fill="#EADCC8"/><g fill="#7A3A2A"><ellipse cx="146" cy="104" rx="15" ry="20" transform="rotate(-14 146 104)"/><ellipse cx="174" cy="100" rx="15" ry="20" transform="rotate(9 174 100)"/><ellipse cx="158" cy="132" rx="15" ry="20" transform="rotate(3 158 132)"/></g><g stroke="#C79A5E" stroke-width="1.1" fill="none" opacity=".9"><path d="M132 90c8 6 12 12 14 20"/><path d="M182 112c-6 8-10 14-10 22"/></g></svg></div>
+        <div class="body">
+          <h3>تمر الوادي بالمكسرات والشوكولاتة</h3>
+          <p class="en">Wadi Dates with Nuts & Chocolate</p>
+          <ul class="prices"><li><span>نص كيلو</span><span class="price">200 <em>ج.م</em></span></li><li><span>١ كيلو</span><span class="price">350 <em>ج.م</em></span></li></ul>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="plate" aria-hidden="true"><svg viewBox="0 0 320 200" role="presentation"><rect width="320" height="200" fill="#EDE2D2"/><path d="M160 32c36 0 60 28 60 66s-26 72-60 72-60-34-60-72 24-66 60-66Z" fill="#EADCC8"/><g fill="#7A3A2A"><ellipse cx="146" cy="104" rx="15" ry="20" transform="rotate(-14 146 104)"/><ellipse cx="174" cy="100" rx="15" ry="20" transform="rotate(9 174 100)"/><ellipse cx="158" cy="132" rx="15" ry="20" transform="rotate(3 158 132)"/></g><g stroke="#C79A5E" stroke-width="1.1" fill="none" opacity=".9"><path d="M132 90c8 6 12 12 14 20"/><path d="M182 112c-6 8-10 14-10 22"/></g></svg></div>
+        <div class="body">
+          <h3>تمرية بالمكسرات والشوكولاتة</h3>
+          <p class="en">Tamriya with Nuts & Chocolate</p>
+          <ul class="prices"><li><span>نص كيلو</span><span class="price">160 <em>ج.م</em></span></li><li><span>١ كيلو</span><span class="price">300 <em>ج.م</em></span></li></ul>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="plate" aria-hidden="true"><svg viewBox="0 0 320 200" role="presentation"><rect width="320" height="200" fill="#F1E6D6"/><path d="M160 32c36 0 60 28 60 66s-26 72-60 72-60-34-60-72 24-66 60-66Z" fill="#EADCC8"/><g fill="#49111C"><ellipse cx="146" cy="110" rx="13" ry="18" transform="rotate(-18 146 110)"/><ellipse cx="170" cy="106" rx="13" ry="18" transform="rotate(12 170 106)"/><ellipse cx="156" cy="134" rx="13" ry="18" transform="rotate(4 156 134)"/><ellipse cx="180" cy="130" rx="13" ry="18" transform="rotate(22 180 130)"/></g><path d="M160 66c-4 12-4 20 0 30" stroke="#B18A50" stroke-width="1.2" fill="none"/></svg></div>
+        <div class="body">
+          <h3>سكري</h3>
+          <p class="en">Sukkari Dates</p>
+          <ul class="prices"><li><span>١ كيلو</span><span class="price">160 <em>ج.م</em></span></li><li><span>٢ كيلو</span><span class="price">300 <em>ج.م</em></span></li></ul>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="plate" aria-hidden="true"><svg viewBox="0 0 320 200" role="presentation"><rect width="320" height="200" fill="#EFE6D7"/><path d="M160 32c36 0 60 28 60 66s-26 72-60 72-60-34-60-72 24-66 60-66Z" fill="#EADCC8"/><g fill="#49111C"><ellipse cx="146" cy="110" rx="13" ry="18" transform="rotate(-18 146 110)"/><ellipse cx="170" cy="106" rx="13" ry="18" transform="rotate(12 170 106)"/><ellipse cx="156" cy="134" rx="13" ry="18" transform="rotate(4 156 134)"/><ellipse cx="180" cy="130" rx="13" ry="18" transform="rotate(22 180 130)"/></g><path d="M160 66c-4 12-4 20 0 30" stroke="#B18A50" stroke-width="1.2" fill="none"/></svg></div>
+        <div class="body">
+          <h3>عجوة المدينة</h3>
+          <p class="en">Ajwa Al-Madinah Dates</p>
+          <ul class="prices"><li><span>١ كيلو</span><span class="price">400 <em>ج.م</em></span></li><li><span>٣ كيلو</span><span class="price">1200 <em>ج.م</em></span></li></ul>
         </div>
       </article>
     </div>
