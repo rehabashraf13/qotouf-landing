@@ -58,7 +58,7 @@
     content:""; position:absolute; left:0; right:0; bottom:0; height:1px;
     background:linear-gradient(90deg,transparent,var(--gold),transparent); opacity:.55;
   }
-  .hero-logo{width:clamp(230px,62vw,330px); margin:0 auto; mix-blend-mode:screen; filter:contrast(1.02)}
+  .hero-logo{width:clamp(230px,62vw,330px); margin:0 auto}
   .hero-logo img{width:100%; height:auto}
   .hero-eyebrow{
     margin:26px auto 0; text-align:center; color:var(--gold-soft);
@@ -395,11 +395,15 @@
         entries.forEach(function (e) {
           if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
         });
-      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+      }, { rootMargin: '0px 0px 6% 0px', threshold: 0 });
       items.forEach(function (el, i) {
-        el.style.transitionDelay = Math.min(i * 60, 260) + 'ms';
+        el.style.transitionDelay = Math.min(i * 55, 220) + 'ms';
         io.observe(el);
       });
+      // Safety net: nothing may stay invisible if the observer never fires.
+      setTimeout(function () {
+        items.forEach(function (el) { el.classList.add('in'); });
+      }, 2600);
     }
     // Sticky WhatsApp bar appears once the hero is scrolled past.
     var bar = document.getElementById('stickyWa');
